@@ -1,0 +1,29 @@
+app:
+  polling_hz: 500
+  overlay_fps: 120
+  theme: "dark"
+  overlay_enabled: true
+  ghost_mode: false
+
+hotkeys:
+  play_hold: "mouse.left"
+  record_toggle: "F9"
+  ghost_toggle: "F10"
+  overlay_cycle: "F8"
+  speed_up: "PageUp"
+  speed_down: "PageDown"
+  select_prev_record: "BracketLeft"
+  select_next_record: "BracketRight"
+  ui_toggle: "F1"
+  profile_prev: "XButton1"
+  profile_next: "XButton2"
+  panic_stop: "Pause"
+
+profiles:
+  default:
+    dpi: 800
+    sensitivity: 1.0
+    active_record: "ak_test"
+    speed: 1.00
+    scale: 1.00
+    records_dir: "./records"
